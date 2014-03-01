@@ -1,6 +1,4 @@
-#summary Overview of the various groups used within the Skyrim masterlist for an easy overview.
-
-= Background =
+### Background
 
 I've wanted several times to have a quick overview of the various groups utilised for the Skyrim masterlist to figure out where a given mod should most likely be placed. The Notepad++ syntax file doesn't seem to fold properly for me, so making a list myself seemed to be the best way forward. Since I was going to make the list, I figured I should share it so other people could enjoy and utilise it as well.
 
@@ -9,7 +7,7 @@ Most of the group names are self-explaining, but some do require a bit of extra 
 - Freso
 
 
-= The groups =
+### The groups
 
   * *Official ESMs*
   * *ESMs*
