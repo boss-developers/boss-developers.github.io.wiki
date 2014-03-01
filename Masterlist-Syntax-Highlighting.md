@@ -1,6 +1,4 @@
-#summary Contains the UserDefineLang.xml for Notepad++ which enables code folding and styling for BOSS masterlists.
-
-= Introduction =
+### Introduction
 
 This is a user defined language syntax highlighter for Notepad++ that colours the masterlist format keywords and enables folding of groups. It must be manually applied from the "Language" menu of Notepad++ to take effect. It is found below the divider, and is labelled "BOSS".
 
@@ -10,7 +8,7 @@ Useful Shortcuts:
  * ALT-2: Close all Folders on Level 2.
  * ...
 
-= Installation =
+### Installation
 Copy the code below and save it into a file named `UserDefineLang.xml`.
 Place this newly created file in following directory: `%APPDATA%\Notepad++\userDefineLang.xml`.
 
@@ -21,9 +19,9 @@ This folder translates to `C:\Users\[your user name]\AppData\Roaming\Notepad++` 
 In case you already have one or more User defined Languages in Notepad++ you have to take care not to overwrite your existing languages. In this case, copy all the code between <NotepadPlus> and </NotepadPlus>
 Paste this exactly after the existing root-tag into your existing xml-file.
 
-== UserDefineLang.xml ==
+### UserDefineLang.xml
 
-{{{
+```
 <NotepadPlus>
     <UserLang name="BOSS" ext="bos" udlVersion="2.1">
         <Settings>
@@ -88,4 +86,4 @@ Paste this exactly after the existing root-tag into your existing xml-file.
         </Styles>
     </UserLang>
 </NotepadPlus>
-}}}
+```
