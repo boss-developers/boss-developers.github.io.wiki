@@ -1,0 +1,58 @@
+#summary How to get set up
+
+= Introduction =
+
+This wiki page contains the standard info dump I've been PMing people joining the team. Saves me having to keep track of it.
+
+= Getting Set Up =
+
+You'll need a SVN client program to work on the BOSS SVN, which is what we use to keep track of all the changes by all the project members. The following instructions are for TortoiseSVN, which is very popular and handy. You can do a Google search for it, then download it and install.
+
+First thing's first, you'll need to get your Google Code password, which is different from your Google account password. To get it, go to "http://better-oblivion-sorting-software.googlecode.com" and sign in. Then click Profile->Settings at the top of the page to see your password. At some point during your first  commit of the BOSS SVN, you're going to be asked for a password by TortoiseSVN, use this Google Code one.
+
+Be sure to follow the BugzillaTrackerHowTo in addition to SVN.
+
+
+  # After installing, navigate to the directory within which you want to hold your 'working copy' of the BOSS SVN, which is what you edit. This directory will soon have a BOSS folder (so no need to create a BOSS folder and go inside that).
+  # Right-click and select 'SVN Checkout...'. Ensure that the URL is "https://better-oblivion-sorting-software.googlecode.com/svn/" without quotes, that the checkout directory ends in "BOSS", the depth is "Fully Recursive" and the revision is "HEAD Revision".
+  # The repository will now be 'checked out' to your working copy. Once that's done, you can find the masterlists for the different games at the locations below. Edit the appropriate masterlist(s) for the game(s) you are contributing for. You can edit them in whatever program you want:
+    * Oblivion: BOSS\data\boss-oblivion\masterlist.txt
+    * Nehrim: BOSS\data\boss-oblivion\masterlist.txt
+    * Fallout 3: BOSS\data\boss-fallout\masterlist.txt
+    * Fallout New Vegas: BOSS\data\boss-fallout-nv\masterlist.txt
+    * Skyrim: BOSS\data\boss-skyrim\masterlist.txt
+  # To commit your changes (ie. upload them for everyone else to see), right-click the file you want to commit, or a parent directory (eg. you can commit either the masterlist, boss-`*`, data or BOSS to have the changes applied), and click 'SVN Commit..'. This will open a window where you can give your commit a log message, and pick and choose which files will be changed. Click 'OK' to commit your changes.
+  # To update your working copy with the latest online changes, right-click a file or folder in your working copy and select 'SVN Update' to do so for the file or the folder you have selected.
+
+Tortoise SVN includes some handy icon overlays to let you know what the state of your local files are compared to the last SVN checkout: if there's a green tick, it means that the files are the same, and a red exclamation mark means your working copy has been edited since you updated from the SVN repo. Those are the two you're most likely to see.
+
+General workflow is something like:
+  # Update working copy from SVN using right-click 'SVN Update'
+  # Edit your working copy files with your changes.
+  # Commit your changes to the SVN using right-click 'SVN Commit...', entering a short message in the relevant box of what you changed so the rest of us can see at a glance.
+  # Rinse and repeat.
+
+Ask if you've got any questions.
+
+
+= How Plugins Are Added =
+
+Most of the time you can get away with just reading the mod's description and putting it into the relevant group in the masterlist, if the description/readme is available online you won't even need to download it. This is mostly for mods that just add a new set of armor, or a new item somewhere. 
+
+Mods of a specific type (like companion mods) almost always go in one group, so they're similar. 
+
+For more complex mods though you'll need to download it and load up TES4Edit/FO3Edit/FNVEdit/TES5Edit (the latter if released - TESVGecko is a suitable alternative), to see exactly what the mod changes and therefore what it would conflict with, and place it based on that.
+
+= Further Reading =
+
+Be sure to read the [Guidelines] before getting stuck in. The BugzillaTrackerHowTo explains how to get set up with and use BOSS's tracker for unrecognised plugins submitted via the BOSS Log. If you're editing the masterlist in Notepad++, then you will probably find the contents of MasterlistSyntaxHighlighting useful.
+
+The masterlist syntax is detailed in the "BOSS Masterlist Syntax.html" file found at data\boss-common\ in the SVN repository. The basics are also covered at the top of each masterlist, if you need a quick reference/reminder while editing.
+
+= Getting Help =
+
+If you have any problems or questions regarding anything relating to BOSS, feel free to ask current members questions. We can all be contacted by PM - the People sub-tab on the BOSS Google Code homepage gives all members' BethSoft forum account names, and they are also given in the BOSS Readme.
+
+Technical questions are best sent to WrinklyNinja, as he's responsible for BOSS's coding and SVN administration (Arthmoor is also an SVN administrator). This includes questions relating to things like how BOSS works, the masterlist syntax, etc.
+
+Load order questions are best sent to members that contribute to the masterlist you are asking about. Who contributes to what is detailed in the BOSS readme. This includes questions like "what do you think about moving X after Y?" and "Alice said that C should be loading after D, but C has a load of patches, so won't that break something?".
