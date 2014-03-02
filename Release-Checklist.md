@@ -2,20 +2,17 @@ This page exists to serve as a reminder for me (WrinklyNinja) of what I need to 
 
 ### Checklist
 
-* Update my local copy of the SVN to the latest version, to make sure I've got all the latest files.
+* Update my local copy of the repositories to the latest revsions, to make sure I've got all the latest files.
 * Update readme links to the latest forum threads.
 * Update generic description links to the latest forum threads.
 * Update Google Code site links to the latest forum threads.
 * Update Version History with release date.
-* Build x86 BOSS.exe, BOSS GUI.exe and boss32.dll executables.
-* Build x64 boss64.dll executable.
+* Tag the release.
+* Build x86 BOSS.exe and BOSS GUI.exe executables.
 * Compile the installer.
 * Put together the 7-zip archive.
-* Upload 7-zip archive to Google Code site.
-* Upload installer to Google Code site.
-* Commit installer to SVN's /releases version subfolder. The version string must contain all three numbers so that older versions of BOSS with a bugged comparison function will find it.
-* Add checksum of installer to "checksums.txt" in the SVN's releases version subfolder. This is required for compatibility with older versions of BOSS.
-* Update SVN's /data/boss-common/latestversion.txt with the release version number.
+* Upload 7-zip archive to the release page.
+* Upload installer to the release page.
 * Update version number on Oblivion Nexus file entry.
 * Update version number on Skyrim Nexus file entry.
 * Update version number on Fallout 3 Nexus file entry.
