@@ -1,5 +1,3 @@
-# BOSSv2 Conversion Notes
-
 ## Authors.txt
 
 ```
@@ -82,22 +80,22 @@ Added `data` folder holding `boss-fallout`, `boss-morrowind` and `boss-oblivion`
 
 These are the revisions of the last code changes before each version was tagged, *not* the revision of the tag itself, in case that gets removed (which it should).
 
-1.4.1 - r278
-1.5   - r753
-1.6   - r1608
-1.6.1 - r1698
-1.6.2 - r1786
-1.6.3 - r1874
-1.6.4 - r1946
-1.6.5 - r1959
-1.7   - r2739
-1.8   - r2961
-1.9   - r3477
-1.9.1 - r3658
-2.0   - r4071
-2.0.1 - r4142
-2.1.0 - r5074
-2.1.1 - r5514
+* 1.4.1 - r278
+* 1.5   - r753
+* 1.6   - r1608
+* 1.6.1 - r1698
+* 1.6.2 - r1786
+* 1.6.3 - r1874
+* 1.6.4 - r1946
+* 1.6.5 - r1959
+* 1.7   - r2739
+* 1.8   - r2961
+* 1.9   - r3477
+* 1.9.1 - r3658
+* 2.0   - r4071
+* 2.0.1 - r4142
+* 2.1.0 - r5074
+* 2.1.1 - r5514
 
 
 ## Command History
