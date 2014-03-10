@@ -58,27 +58,19 @@ ZiggyX200@gmail.com              = ZiggyX200 <ziggyx200@gmail.com>
 zoe.alice.kahala@gmail.com       = Zoe Alice Kahala <zoe.alice.kahala@gmail.com>
 ```
 
-## Repository Structure Changes
+## Importing From SVN
 
-Note: use `git log --grep@<revision>` to find the corresponding Git commit SHA.
-
-Oblivion masterlist starts off at `/`. Removed from this location in r1244.
-
-Source code first added in r18 as `BOSS.cpp`. Then gets moved into `BOSS source code` in r20. Moved to `BOSS source code/OB/BOSS.cpp` in r1138. Moved to `code` in r1218.
-
-Docs added into `Documentation` in r176. Moved into `data/boss-oblivion/docs` in r1216.
-
-FO3 masterlist added into `FO3Masterlist` in 334. Moved into `data-fallout` in r1244.
-
-`Forum Starter Post.txt` added in r840.
-
-`New FO3 BOSS/BOSS-F.txt` added in r640. `FO3Masterlist/BOSS-F.txt added in r641. `BOSS source code/BOSS-F.cpp` added in r645.
-
-Added `data` folder holding `boss-fallout`, `boss-morrowind` and `boss-oblivion` folders in r1215.
+```
+git svn init --authors-file=../authors.txt http://better-oblivion-sorting-software.googlecode.com/svn/
+git svn fetch
+git checkout git-svn
+git checkout -b master
+git branch -D git-svn
+```
 
 ## Tag Revisions
 
-These are the revisions of the last code changes before each version was tagged, *not* the revision of the tag itself, in case that gets removed (which it should).
+These are the revisions of the last code changes before each version was tagged, *not* the revision of the tag itself, in case that gets removed (which it should). Use `git log --grep@<revision>` to find the corresponding Git commit SHA.
 
 * 1.4.1 - r278
 * 1.5   - r753
