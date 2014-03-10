@@ -58,16 +58,6 @@ ZiggyX200@gmail.com              = ZiggyX200 <ziggyx200@gmail.com>
 zoe.alice.kahala@gmail.com       = Zoe Alice Kahala <zoe.alice.kahala@gmail.com>
 ```
 
-## Importing From SVN
-
-```
-git svn init --authors-file=../authors.txt http://better-oblivion-sorting-software.googlecode.com/svn/
-git svn fetch
-git checkout git-svn
-git checkout -b master
-git branch -D git-svn
-```
-
 ## Tag Revisions
 
 These are the revisions of the last code changes before each version was tagged, *not* the revision of the tag itself, in case that gets removed (which it should). Use `git log --grep@<revision>` to find the corresponding Git commit SHA.
@@ -94,12 +84,27 @@ These are the revisions of the last code changes before each version was tagged,
 
 The command `git log --pretty=format: --name-only --diff-filter=A | sort -` was used to generate a list of all the files in the repository history.
 
-1. `git svn init http://better-oblivion-sorting-software.googlecode.com/svn/`
-2. `git svn fetch --authors-file=../authors.txt`
-3. `git filter-branch --force --index-filter "git rm -r --cached --ignore-unmatch wiki releases MWmasterlist code/boss-common/tags code/boss-gui/tags code/boss-cli/tags code/tags code/boss-api-tester/tags code/boss-api/tags data/boss-oblivion/masterlist.yaml data/boss-skyrim/masterlist.yaml data/boss-nehrim/masterlist.yaml data/boss-fallout/masterlist.yaml data/boss-fallout-nv/masterlist.yaml ' better-oblivion-sorting-software --username jacksonleist/fo3/' data/boss-oblivion/userlist.txt data/userlist.txt data/boss-common/latestversion.txt data/boss-common/userlist.txt data/boss-fallout-nv/masterlist.txt.r2061 trunk data/boss-api" --prune-empty --tag-name-filter cat -- --all`
-4. `git rm -rf .git/regs/original`
-5. `git reflog expire --expire=now --all`
-6. `git gc --aggressive --prune=now`
+To clone the repository from the SVN and remove totally unwanted files:
+```
+git svn init http://better-oblivion-sorting-software.googlecode.com/svn/
+git svn fetch --authors-file=../authors.txt
+git checkout git-svn
+git checkout -b master
+git branch -D git-svn
+git filter-branch --force --index-filter "git rm -r --cached --ignore-unmatch wiki releases MWmasterlist code/boss-common/tags code/boss-gui/tags code/boss-cli/tags code/tags code/boss-api-tester/tags code/boss-api/tags data/boss-oblivion/masterlist.yaml data/boss-skyrim/masterlist.yaml data/boss-nehrim/masterlist.yaml data/boss-fallout/masterlist.yaml data/boss-fallout-nv/masterlist.yaml ' better-oblivion-sorting-software --username jacksonleist/fo3/' data/boss-oblivion/userlist.txt data/userlist.txt data/boss-common/latestversion.txt data/boss-common/userlist.txt data/boss-fallout-nv/masterlist.txt.r2061 trunk data/boss-api" --prune-empty --tag-name-filter cat -- --all
+```
+
+To clean up after any `filter-branch`, the following was used:
+
+```
+git rm -rf .git/regs/original
+git reflog expire --expire=now --all
+git gc --aggressive --prune=now
+```
+
+### Code Repository
+
+`git filter-branch --force --index-filter "git rm -r --cached --ignore-unmatch data/boss-skyrim data/boss-fallout data/boss-fallout-nv 'data/boss-common/Generic BOSS Description (BBCode).txt' data/boss-nehrim data/boss-morrowind masterlist.txt FO3Masterlist 'Forum Starter Post.txt' 'data/boss-oblivion/FCOM-only masterlist.txt' 'data/boss-oblivion/non-ASCII mods.txt' data/boss-oblivion/masterlist.txt 'data/boss-oblivion/Forum Starter Post.txt' 'data/boss-oblivion/old FCOM only masterlist.txt' 'data/boss-oblivion/Thread History.txt'" --prune-empty --tag-name-filter cat -- --all`
 
 
 ### Masterlist Repositories
@@ -127,7 +132,3 @@ All repositories apart from the Oblivion need the following run on them, to remo
 #### Fallout: New Vegas
 
 `git filter-branch --force --index-filter "git rm -r --cached --ignore-unmatch code data/boss-common  'BOSS source code' BOSS.cpp Documentation 'New FO3 BOSS' BOSS.nsi data/boss-morrowind data/boss-fallout data/boss-skyrim data/boss-oblivion data/boss-nehrim FO3Masterlist masterlist.txt 'Forum Starter Post.txt'" --prune-empty --tag-name-filter cat -- --all`
-
-### Code Repository
-
-`git filter-branch --force --index-filter "git rm -r --cached --ignore-unmatch data/boss-skyrim data/boss-fallout data/boss-fallout-nv 'data/boss-common/Generic BOSS Description (BBCode).txt' data/boss-nehrim data/boss-morrowind masterlist.txt FO3Masterlist 'Forum Starter Post.txt' 'data/boss-oblivion/FCOM-only masterlist.txt' 'data/boss-oblivion/non-ASCII mods.txt' data/boss-oblivion/masterlist.txt 'data/boss-oblivion/Forum Starter Post.txt' 'data/boss-oblivion/old FCOM only masterlist.txt' 'data/boss-oblivion/Thread History.txt'" --prune-empty --tag-name-filter cat -- --all`
