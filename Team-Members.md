@@ -10,6 +10,7 @@ In alphabetical order, the current team members are:
         <tr><td>Aellis-BOSS<td colspan="2">Aellis<td>&#x2713;<td><td><td>&#x2713;<td><td>
         <tr><td colspan="2">egocarib<td>-<td><td><td><td>&#x2713;<td><td>
         <tr><td colspan="3">Freso<td><td><td><td>&#x2713;<td><td>
+        <tr><td colspan="3">Foffy123<td><td><td>&#x2713;<td><td><td>
         <tr><td colspan="2">ineedbettername<td>-<td><td><td><td>&#x2713;<td><td>
         <tr><td colspan="3">LotteryDiscountz<td><td><td><td>&#x2713;<td><td>
         <tr><td colspan="3">niveuseverto<td><td><td><td><td><td>&#x2713;
