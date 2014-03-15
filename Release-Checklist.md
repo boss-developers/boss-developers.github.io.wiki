@@ -3,8 +3,6 @@ This page exists to serve as a reminder for me (WrinklyNinja) of what I need to 
 ### Checklist
 
 * Update my local copy of the repositories to the latest revsions, to make sure I've got all the latest files.
-* Update readme links to the latest forum threads.
-* Update generic description links to the latest forum threads.
 * Update Version History with release date.
 * Tag the release.
 * Build x86 BOSS.exe and BOSS GUI.exe executables.
