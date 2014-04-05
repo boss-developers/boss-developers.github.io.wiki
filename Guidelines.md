@@ -10,26 +10,6 @@ Similarly, as I started this and have my name (alias) against it I reserve the r
 
 Members of the project will get credit. Not that it will change anyone's life... :)
 
-### Adding Bash Tags
-
-Before adding a tag to a mod, it is recommended that you: 
-
-1. Check the mod in TES4Edit to see if it does actually require that tag.
-
-2. Think about the nature of the mod, is it designed so that it is ok if things get overriden, or will it malfunction if that occurs?
-
-3. Read the mod documentation and the mod description field in Wrye Bash to check whether the mod author has supplied any tags with it, or recommended any to be added.
-
-That should ensure you have the correct information, so you can start to add the necessary tags. Use the Wrye Bash/Flash/Flash NV readme as a reference, and use the bash tag message notation:
-
-```
-% {{BASH: x, y, z,..., n}} comment about why tag is required.
-```
-
-Where x,y,z and n are all tags from the tag list.
-
-Since Bash tags after the Bash Patch are ignored, any mods which may require them, but load after the Bashed Patch for the time being should have the tag suggestion commented out so as to not confuse users.
-
 ### Notes
 
 In communication, probably better to use your Bethsoft Forum name instead of your Google Account name. We all know each other by the aliases from the forum.
