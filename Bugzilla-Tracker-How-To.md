@@ -8,13 +8,13 @@ In addition, there are a few other projects using the same Bugzilla server to tr
 
 ### Getting Set Up
 
-First, you must register a for an account at the tracker [here](http://bugzilla.darkcreations.org/). Once that is done, contact WrinklyNinja (or another admin) to get the permissions to work on the BOSS part of the tracker. You will also be added to the mailing list(s) for the component(s) you contribute to, and may be made the Default Assignee for the component(s) for which you are the most active contributor (it is a technical designation without any real consequences).
+First, you must register a for an account at the tracker [here](http://bugzilla.darkcreations.org/). Once that is done, contact a team admin to get the permissions to work on the BOSS part of the tracker. You will also be added to the mailing list(s) for the component(s) you contribute to, and may be made the Default Assignee for the component(s) for which you are the most active contributor (it is a technical designation without any real consequences).
 
 The permissions you receive will reflect your position on the team as on this site, so Admins get permissions to modify pretty much anything in the BOSS product and other team members get permissions to create and edit and close bugs.
 
 If you don't want to be sent mail, or only want to be sent mail for certain things, you can customise your email settings through your [user preferences](http://bugzilla.darkcreations.org/userprefs.cgi?tab=email) page.
 
-If you have been made the Default Assignee of a component but no longer wish to be so for any reason, contact WrinklyNinja (or another admin) to notify him of your wishes, and he will find a replacement then remove you.
+If you have been made the Default Assignee of a component but no longer wish to be so for any reason, contact an admin.
 
 You may find the [Bugzilla User Style](#wiki-helpful-user-style) useful when browsing the tracker.
 
@@ -42,7 +42,7 @@ The plugin's filename is given as the "bug" summary, this can be copy/pasted int
 
 A link to the plugin may be provided in the comment(s) attached to the "bug", if no link is provided then the user must have entered some other text as notes, which will also be displayed in the comment(s). This may include suggested Bash Tags, suggested load order positions, dirty mod info, etc. *Make sure to check the comments for information on the plugin.*
 
-Once you have added the plugin to the masterlist and committed it to the Google Code repository, you can close the "bug" by setting the two drop-down lists marked "Status" to "RESOLVED" and "FIXED", then pressing the "Save Changes" button. If you can't see them, the "Status" boxes are just below the big "Additional Comments" text box and above the comments list.
+Once you have added the plugin to the masterlist and committed it, you can close the "bug" by setting the two drop-down lists marked "Status" to "RESOLVED" and "FIXED", then pressing the "Save Changes" button. If you can't see them, the "Status" boxes are just below the big "Additional Comments" text box and above the comments list.
 
 If there was more than one bug listed, then you can move between bugs using the options just above the current bug's summary heading, near the top of the page. This saves you having to go back to the bug list and click on the next bug there.
 
