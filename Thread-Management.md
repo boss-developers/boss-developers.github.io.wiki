@@ -5,46 +5,56 @@ This wiki page is aimed at anyone managing a BOSS thread, or anyone who finds th
 
 ### The Opening Post
 
-The opening posts for the BOSS threads are stored in two parts on the BOSS SVN:
+The opening posts for the BOSS threads are stored in two parts:
 
-  * The generic part is stored at `data/boss-common/Generic BOSS Description (BBCode).txt`.
-  * The game-specific part is stored at `data/boss-<game>/Thread History.txt`, where `<game>` is one of `fallout`, `fallout-nv`, `oblivion`, `nehrim`, `skyrim` or `morrowind`.
+  * The generic part is stored below.
+  * The game-specific part is stored in the `Thread History.txt` file in each game's repository.
 
-When creating a BOSS thread, first copy/paste the contents of the generic part into the opening post text box, then insert the contents of the game-specific part into the generic part, just below the `[/center]` on line 3. The top of the post should then look something like this:
+When creating a BOSS thread, first copy/paste the contents of the generic part into the opening post text box, copy/paste the game-specific part below it.
+
+#### Generic Opening Post
 
 ```
 [center][size=6]BOSS[/size]
 
-A "one-click" program that quickly optimises plugin load orders for TES III: Morrowind, TES IV: Oblivion, Nehrim - At Fate's Edge, TES V: Skyrim, Fallout 3 and Fallout: New Vegas.[/center]
+A plugin load order optimiser for TES IV: Oblivion, Nehrim - At Fate's Edge, TES V: Skyrim, Fallout 3 and Fallout: New Vegas.[/center]
 
-Threads:
-[spoiler]
-[topic=1402404]Thread 19[/topic]
-[topic=1398450]Thread 18[/topic]
-[topic=1395580]Thread 17[/topic]
-[topic=1387944]Thread 16[/topic]
-[topic=1383848]Thread 15[/topic]
-[topic=1376899]Thread 14[/topic]
-[topic=1373340]Thread 13[/topic]
-[topic=1369443]Thread 12[/topic]
-[topic=1367151]Thread 11[/topic]
-[topic=1364515]Thread 10[/topic]
-[topic=1362267]Thread 9[/topic]
-[topic=1359366]Thread 8[/topic]
-[topic=1355177]Thread 7[/topic]
-[topic=1351114]Thread 6[/topic]
-[topic=1346390]Thread 5[/topic]
-[topic=1339007]Thread 4[/topic]
-[topic=1329953]Thread 3[/topic]
-[topic=1316089]Thread 2[/topic]
-[topic=1256118]Thread 1[/topic]
-[/spoiler]
+[size=5]Introduction[/size]
 
-[size=5]Features[/size]
+BOSS is designed to assist mod users in avoiding detrimental conflicts, by setting the correct load order for the plugins they have installed.
 
-BOSS is designed to assist mod users in avoiding serious conflicts, by setting the correct load order for the plugins they have installed. BOSS recognises over 22,100 plugins across the 6 games it supports, with the breakdown being roughly:
+BOSS also provides thousands of plugin-specific messages, including usage notes, Bash Tag suggestions, requirements, incompatibilities, bug warnings and installation mistake notifications. It supports the sorting of plugins ghosted by the Wrye *ash (Wrye Bash, Wrye Flash, Wrye Flash NV, Wrye Smash) utilities, is highly customisable, has been translated into multiple languages, and is simple to use.
+
+Although BOSS recognises tens of thousands of plugins, it is not a complete solution to load ordering issues, as there are many more mods available. To properly place unrecognised plugins, a good working knowledge of mod load ordering is still necessary, for which some research and documentation reading will go a long way. See the Introduction To Load Orders section of BOSS's readme for an overview.
+
+[size=5]Downloads[/size]
+
+BOSS can be downloaded from its [url="http://boss-developers.github.io"]website[/url].
+
+[size=5]Contributions & Help[/size]
+
+General discussion, and the submission of questions, suggestions and unrecognised or unclean mods, takes place in BOSS's official threads, which are linked to at the bottom of its [url="http://boss-developers.github.io"]website[/url].
+
+User contribution of additions and corrections to the masterlist are vital to the upkeep of BOSS. Let us know what you know.
+
+Lists of unrecognized mods are welcome but the only way we can include them in the database in a timely way is if we get:
+
+[LIST]
+[*]The ESP/ESM file name(s).[/*]
+[*]A link to where the description, download or readme can be found to read or download.[/*]
+[*]A brief description of each mod will also help. Feel free to make load order suggestions.[/*]
+[/LIST]
+Lists of unclean mods are also very welcome, but for the report to be most useful we require:
+[LIST]
+[*]The ESP/ESM file name(s).[/*]
+[*]The number of records removed (the ITM count) as shown by TES4Edit/FO3Edit/FNVEdit/TES5Edit (not the number of records processed).[/*]
+[*]The number of records undeleted (the UDR count) as shown by TES4Edit/FO3Edit/FNVEdit/TES5Edit (not the number of records processed).[/*]
+[*]The CRC(s) of the unlcean ESP/ESM file name(s). Make sure that the CRCs are of the uncleaned files, not the files after cleaning. The CRC(s) may be calculated using BOSS, Wrye *ash or 7-zip, with other sources being unverified as correct. In the case of 7-zip, the "CRC checksum for data" is the one required.[/*]
+[/LIST]
+[size=5]License[/size]
+
+[i]See the ReadMe in the download for more information.[/i]
 ```
-
 
 ### Updating the Thread History
 
