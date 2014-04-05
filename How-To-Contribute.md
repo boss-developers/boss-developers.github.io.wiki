@@ -1,6 +1,6 @@
 This page will guide anyone wishing to contribute to BOSS directly through the process of getting set up and making their first contribution. You don't need to be a project member to join in!
 
-If you aren't already aware, it's worth noting that BOSS's main developers and maintainers have switched to working on [LOOT](https://github.com/loot) in favour of BOSS. It's up to you whether you want to join them, or stick with contributing to BOSS.
+If you aren't already aware, it's worth noting that BOSS's main developers and maintainers have switched to working on [LOOT](https://github.com/loot) instead of BOSS. It's up to you whether you want to join them, or stick with contributing to BOSS.
 
 ### Getting Set Up
 
