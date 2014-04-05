@@ -16,3 +16,11 @@ Most of the time you can get away with just reading the mod's description and pu
 Mods of a specific type (like companion mods) almost always go in one group, so they're similar.
 
 For more complex mods though you'll need to download it and load up TES4Edit/FO3Edit/FNVEdit/TES5Edit, to see exactly what the mod changes and therefore what it would conflict with, and place it based on that.
+
+### Bash Tags
+
+All Oblivion and Skyrim Bash Tags are fully documented in the Wrye Bash Advanced Readme. However, in the absence of thorough documentation for Wrye Flash, the following Tags are recognised by it for Fallout 3 and Fallout: New Vegas:
+
+* Deflst: Mod over-rides FormID changes, works a little like the Delev tag. Required for mods that remove items from repair lists, amongst other things.
+* Destructible: Mod modifies destructible statistics for objects (Import Destuctible)
+* WeaponMods: (New Vegas only) mod changes modifications for weapons (such as scope, suppressor, ex-magazine, etc.) (Import Weapon Modifications).
