@@ -1,3 +1,5 @@
+**Note: This page is currently outdated.**
+
 This is but one method to edit and commit a masterlist. It is not the only or even the best way. But by using this method for your first few commits, you'll gain experience without making common mistakes.
 
 ### Tools
