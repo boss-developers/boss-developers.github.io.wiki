@@ -24,3 +24,11 @@ All Oblivion and Skyrim Bash Tags are fully documented in the Wrye Bash Advanced
 * Deflst: Mod over-rides FormID changes, works a little like the Delev tag. Required for mods that remove items from repair lists, amongst other things.
 * Destructible: Mod modifies destructible statistics for objects (Import Destuctible)
 * WeaponMods: (New Vegas only) mod changes modifications for weapons (such as scope, suppressor, ex-magazine, etc.) (Import Weapon Modifications).
+
+Before adding a tag to a mod, it is recommended that you: 
+
+1. Check the mod in TES5Edit to see if it does actually require that tag.
+2. Think about the nature of the mod, is it designed so that it is ok if things get overriden, or will it malfunction if that occurs?
+3. Read the mod documentation and the mod description field in Wrye Bash to check whether the mod author has supplied any tags with it, or recommended any to be added.
+
+Since Bash tags after the Bash Patch are ignored, any mods which may require them, but load after the Bashed Patch for the time being should have the tag suggestion commented out so as to not confuse users.
