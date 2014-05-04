@@ -41,7 +41,7 @@ Team members don't need to fork BOSS repositories, and can instead clone the ori
 3. If you have committed changes to your local repository, and someone else synced their changes to the online repository after you last synced, then you may need to manually merge the changes. You'll know if you have to do this because GFW will give you an error message when you try to sync, in which case see [[Resolving Conflicts|Resolving-Conflicts]].
 4. You should also have a read of the [[Guidelines|Guidelines]] and [[Member Responsibilities|Member-Responsibilities]] pages to familiarise yourself with their contents.
 
-Also be sure to go through the contents of [[Bugzilla Tracker How To|Bugzilla-Tracker-How-To]].
+Also be sure to go through the contents of [[Using The Issue Trackers|Using-The-Issue-Trackers]].
 
 ### Getting Help
 
