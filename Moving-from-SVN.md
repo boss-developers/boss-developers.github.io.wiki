@@ -97,7 +97,7 @@ git filter-branch --force --index-filter "git rm -r --cached --ignore-unmatch wi
 To clean up after any `filter-branch`, the following was used:
 
 ```
-git rm -rf .git/regs/original
+git rm -rf .git/refs/original
 git reflog expire --expire=now --all
 git gc --aggressive --prune=now
 ```
